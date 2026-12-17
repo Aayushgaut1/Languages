@@ -1,0 +1,180 @@
+{
+  "version": "1.0.0",
+  "description": "Script rendering rules, directionality, and font fallback chains for Windows and bundled assets.",
+  "scripts": {
+    "latin": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.0,
+      "font_candidates": ["segoeui.ttf", "seguisb.ttf", "arial.ttf", "tahoma.ttf", "l_10646.ttf"]
+    },
+    "greek": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.0,
+      "font_candidates": ["segoeui.ttf", "arial.ttf", "tahoma.ttf"]
+    },
+    "cyrillic": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.0,
+      "font_candidates": ["segoeui.ttf", "arial.ttf", "tahoma.ttf"]
+    },
+    "armenian": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.0,
+      "font_candidates": ["sylfaen.ttf", "segoeui.ttf"]
+    },
+    "georgian": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.0,
+      "font_candidates": ["sylfaen.ttf", "segoeui.ttf"]
+    },
+    "arabic": {
+      "rtl": true,
+      "complex_shaping": true,
+      "scale_factor": 1.15,
+      "font_candidates": ["DUBAI-REGULAR.TTF", "segoeui.ttf", "tahoma.ttf", "arial.ttf"]
+    },
+    "hebrew": {
+      "rtl": true,
+      "complex_shaping": false,
+      "scale_factor": 1.05,
+      "font_candidates": ["segoeui.ttf", "tahoma.ttf", "arial.ttf"]
+    },
+    "thaana": {
+      "rtl": true,
+      "complex_shaping": true,
+      "scale_factor": 1.12,
+      "font_candidates": ["mvboli.ttf", "segoeui.ttf"]
+    },
+    "devanagari": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.05,
+      "font_candidates": ["Nirmala.ttc", "mangal.ttf"]
+    },
+    "bengali": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.08,
+      "font_candidates": ["Nirmala.ttc"]
+    },
+    "gurmukhi": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.05,
+      "font_candidates": ["Nirmala.ttc"]
+    },
+    "gujarati": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.05,
+      "font_candidates": ["Nirmala.ttc"]
+    },
+    "odia": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.08,
+      "font_candidates": ["Nirmala.ttc"]
+    },
+    "tamil": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.0,
+      "font_candidates": ["Nirmala.ttc"]
+    },
+    "telugu": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.05,
+      "font_candidates": ["Nirmala.ttc"]
+    },
+    "kannada": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.05,
+      "font_candidates": ["Nirmala.ttc"]
+    },
+    "malayalam": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.0,
+      "font_candidates": ["Nirmala.ttc"]
+    },
+    "sinhala": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.05,
+      "font_candidates": ["Nirmala.ttc"]
+    },
+    "thai": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.08,
+      "font_candidates": ["LeelawUI.ttf", "tahoma.ttf"]
+    },
+    "lao": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.08,
+      "font_candidates": ["LeelawUI.ttf"]
+    },
+    "khmer": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.12,
+      "font_candidates": ["LeelawUI.ttf"]
+    },
+    "myanmar": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.08,
+      "font_candidates": ["mmrtext.ttf"]
+    },
+    "tibetan": {
+      "rtl": false,
+      "complex_shaping": true,
+      "scale_factor": 1.15,
+      "font_candidates": ["himalaya.ttf"]
+    },
+    "cjk_hans": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.08,
+      "font_candidates": ["msyh.ttc", "simsun.ttc"]
+    },
+    "cjk_hant": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.08,
+      "font_candidates": ["msjh.ttc", "mingliub.ttc"]
+    },
+    "japanese": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.08,
+      "font_candidates": ["YuGothM.ttc", "msgothic.ttc", "msyh.ttc"]
+    },
+    "hangul": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.08,
+      "font_candidates": ["malgun.ttf"]
+    },
+    "ethiopic": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.05,
+      "font_candidates": ["ebrima.ttf"]
+    },
+    "cherokee": {
+      "rtl": false,
+      "complex_shaping": false,
+      "scale_factor": 1.05,
+      "font_candidates": ["gadugi.ttf"]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Generated runtime audio & visual verification outputs
+assets/audio/*.wav
+assets/textures/*.png
+output/screenshots/*.png
+output/videos/*.mp4
+
+# Keep directory structure with .gitkeep if needed
+.DS_Store
+Thumbs.db
